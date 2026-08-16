@@ -1,0 +1,131 @@
+.processWrapper {
+  background-color: var(--color-deep-forest);
+  color: var(--color-cream);
+  padding: var(--space-24) 0;
+  position: relative;
+}
+
+.stepNav {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: var(--space-2);
+  margin-bottom: var(--space-12);
+  border-bottom: 1px solid rgba(248, 238, 219, 0.15);
+  padding-bottom: var(--space-4);
+}
+
+@media (max-width: 900px) {
+  .stepNav {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .stepNav {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.stepBtn {
+  background: transparent;
+  color: var(--color-cream);
+  border: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  padding: 12px;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  text-align: left;
+}
+
+.stepBtn:hover {
+  background: rgba(248, 238, 219, 0.08);
+}
+
+.stepBtn.activeStep {
+  background: rgba(240, 191, 73, 0.15);
+  border-left: 3px solid var(--color-wheat);
+}
+
+.stepNumber {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--color-wheat);
+}
+
+.stepLabel {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wide);
+}
+
+.activeDisplay {
+  background-color: rgba(248, 238, 219, 0.04);
+  border: 1px solid rgba(240, 191, 73, 0.2);
+  border-radius: var(--radius-2xl);
+  padding: var(--space-12);
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: var(--space-8);
+  align-items: center;
+}
+
+@media (max-width: 900px) {
+  .activeDisplay {
+    grid-template-columns: 1fr;
+    padding: var(--space-6);
+  }
+}
+
+.displayNumber {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 6vw, 5rem);
+  font-weight: 800;
+  color: var(--color-wheat);
+  line-height: 0.9;
+  margin-bottom: var(--space-2);
+}
+
+.displayTitle {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  font-weight: 800;
+  margin-bottom: var(--space-4);
+}
+
+.displayDesc {
+  font-size: var(--text-body-lg);
+  color: var(--color-text-inverse-muted);
+  line-height: 1.65;
+  margin-bottom: var(--space-6);
+}
+
+.deliverableCard {
+  background-color: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(248, 238, 219, 0.15);
+  border-radius: var(--radius-xl);
+  padding: var(--space-8);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.deliverableLabel {
+  font-family: var(--font-display);
+  font-size: var(--text-caption);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wider);
+  color: var(--color-wheat);
+}
+
+.deliverableText {
+  font-size: 1.1rem;
+  font-weight: 700;
+  line-height: 1.4;
+}

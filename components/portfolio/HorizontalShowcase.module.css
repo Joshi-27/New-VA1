@@ -1,0 +1,124 @@
+.pinnedSection {
+  position: relative;
+  width: 100%;
+  background-color: var(--color-deep-forest);
+  color: var(--color-cream);
+  padding: var(--space-24) 0;
+  overflow: hidden;
+}
+
+.introRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: var(--space-12);
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.horizontalTrackWrapper {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.horizontalTrack {
+  display: flex;
+  gap: var(--space-8);
+  width: fit-content;
+  padding-right: var(--space-24);
+  padding-left: var(--container-padding);
+}
+
+@media (max-width: 900px) {
+  .horizontalTrackWrapper {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: var(--space-6);
+  }
+
+  .horizontalTrack {
+    padding-right: var(--space-6);
+    padding-left: var(--space-4);
+    gap: var(--space-4);
+  }
+}
+
+.projectCard {
+  width: clamp(340px, 42vw, 560px);
+  flex-shrink: 0;
+  background-color: rgba(248, 238, 219, 0.05);
+  border: 1px solid rgba(248, 238, 219, 0.12);
+  border-radius: var(--radius-2xl);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform var(--transition-medium), border-color var(--transition-medium);
+  text-decoration: none;
+  color: inherit;
+}
+
+.projectCard:hover {
+  transform: translateY(-8px);
+  border-color: var(--color-wheat);
+}
+
+.cardMedia {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
+
+.cardMedia img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-slow);
+}
+
+.projectCard:hover .cardMedia img {
+  transform: scale(1.08);
+}
+
+.cardBody {
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  flex-grow: 1;
+}
+
+.categoryTag {
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wider);
+  color: var(--color-wheat);
+}
+
+.cardTitle {
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 2vw, 1.65rem);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.cardTagline {
+  font-size: 0.88rem;
+  color: var(--color-text-inverse-muted);
+  line-height: 1.5;
+}
+
+.scrollHint {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-family: var(--font-display);
+  font-size: var(--text-caption);
+  font-weight: 700;
+  letter-spacing: var(--tracking-wider);
+  color: var(--color-wheat);
+  text-transform: uppercase;
+}

@@ -1,0 +1,120 @@
+.wallGrid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: var(--space-4);
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .wallGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.card {
+  background-color: var(--color-surface-light);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  position: relative;
+  transition: transform var(--transition-medium), box-shadow var(--transition-medium);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Card Column Spans */
+.col4 {
+  grid-column: span 4;
+}
+
+.col8 {
+  grid-column: span 8;
+}
+
+.col6 {
+  grid-column: span 6;
+}
+
+.col12 {
+  grid-column: span 12;
+}
+
+@media (max-width: 900px) {
+  .col4, .col8, .col6, .col12 {
+    grid-column: span 1;
+  }
+}
+
+.mediaContainer {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.mediaReel {
+  aspect-ratio: 9 / 16;
+}
+
+.mediaWide {
+  aspect-ratio: 16 / 9;
+}
+
+.mediaSquare {
+  aspect-ratio: 1 / 1;
+}
+
+.cardContent {
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.cardTag {
+  font-family: var(--font-display);
+  font-size: var(--text-caption);
+  font-weight: 700;
+  letter-spacing: var(--tracking-wider);
+  text-transform: uppercase;
+  color: var(--color-cherry);
+}
+
+.cardTitle {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.cardDesc {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+}
+
+.scriptBox {
+  background-color: var(--color-deep-forest);
+  color: var(--color-cream);
+  padding: var(--space-6);
+  border-radius: var(--radius-lg);
+  font-family: monospace;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  border-left: 4px solid var(--color-wheat);
+}
+
+.statBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background-color: rgba(220, 92, 53, 0.12);
+  color: var(--color-cherry);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  width: fit-content;
+}

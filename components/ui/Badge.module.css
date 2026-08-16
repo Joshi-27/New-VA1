@@ -1,0 +1,41 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-display);
+  font-size: var(--text-caption);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wider);
+  width: fit-content;
+}
+
+.variantForest {
+  background-color: rgba(51, 112, 57, 0.14);
+  color: var(--color-forest);
+  border: 1px solid rgba(51, 112, 57, 0.3);
+}
+
+.variantDeepForest {
+  background-color: var(--color-deep-forest);
+  color: var(--color-wheat);
+  border: 1px solid rgba(240, 191, 73, 0.3);
+}
+
+.variantWheat {
+  background-color: var(--color-wheat);
+  color: var(--color-deep-forest);
+}
+
+.variantCherry {
+  background-color: var(--color-cherry);
+  color: var(--color-cream);
+}
+
+.variantOutline {
+  background-color: transparent;
+  color: inherit;
+  border: 1px solid currentColor;
+}
